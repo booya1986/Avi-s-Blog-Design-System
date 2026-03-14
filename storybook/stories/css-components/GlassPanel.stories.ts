@@ -1,0 +1,17 @@
+import type { Meta, StoryObj } from '@storybook/html';
+
+const meta: Meta = {
+  title: 'Components/GlassPanel',
+};
+export default meta;
+
+export const Default: StoryObj = {
+  render: () => `
+    <div class="ads-grid-bg" style="padding:40px;min-height:200px;background:#1b1b1b;">
+      <div class="ads-glass" style="max-width:400px;padding:24px;">
+        <h3 style="color:#dcdad5;margin-bottom:8px;">פאנל זכוכית</h3>
+        <p style="color:#a09d96;font-size:0.9rem;">תוכן מוצג מעל רקע מטושטש עם אפקט זכוכית.</p>
+      </div>
+    </div>
+  `,
+};
