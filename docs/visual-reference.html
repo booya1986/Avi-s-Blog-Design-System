@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מערכת העיצוב של אבי — מראה ויזואלי</title>
+  <link rel="stylesheet" href="../packages/tokens/src/index.css">
+  <link rel="stylesheet" href="../packages/css-components/dist/index.css">
+  <style>
+    body { min-height: 100vh; }
+    section { margin-bottom: 60px; }
+    section h2 { margin-bottom: 20px; }
+    .ref-row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+    .ref-swatch { width: 48px; height: 48px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); }
+    .ref-swatch-item { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+    .ref-label { color: var(--ads-color-text-muted); font-size: 0.75rem; font-family: monospace; }
+  </style>
+</head>
+<body class="ads-grid-bg">
+  <div style="max-width:1100px;margin:0 auto;padding:60px 40px;">
+
+    <header style="text-align:center;margin-bottom:60px;">
+      <div class="ads-text-accent ads-text-small" style="letter-spacing:3px;text-transform:uppercase;margin-bottom:16px;">מערכת עיצוב</div>
+      <h1>מערכת העיצוב של אבי</h1>
+      <p style="margin-top:12px;">כל הרכיבים והטוקנים במקום אחד</p>
+    </header>
+
+    <section>
+      <h2>צבעים</h2>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#1b1b1b;"></div><span class="ref-label">--ads-color-bg-primary #1b1b1b</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#0d1117;"></div><span class="ref-label">--ads-color-bg-terminal #0d1117</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#22C55E;"></div><span class="ref-label">--ads-color-accent #22C55E</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#4ade80;"></div><span class="ref-label">--ads-color-accent-light #4ade80</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#dcdad5;"></div><span class="ref-label">--ads-color-text-heading #dcdad5</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#c5c1b9;"></div><span class="ref-label">--ads-color-text-body #c5c1b9</span></div>
+      <div class="ref-swatch-item"><div class="ref-swatch" style="background:#a09d96;"></div><span class="ref-label">--ads-color-text-muted #a09d96</span></div>
+    </section>
+
+    <section>
+      <h2>טיפוגרפיה</h2>
+      <h1>כותרת ראשית (H1)</h1>
+      <h2>כותרת משנית (H2)</h2>
+      <h3>כותרת שלישית (H3)</h3>
+      <p>טקסט גוף רגיל.</p>
+      <p class="ads-text-muted">טקסט משני.</p>
+      <p class="ads-text-accent">טקסט מודגש בירוק.</p>
+    </section>
+
+    <section>
+      <h2>כרטיסים</h2>
+      <div class="ref-row">
+        <div class="ads-card" style="flex:1;max-width:320px;">
+          <div class="ads-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg></div>
+          <div class="ads-card-title">רכיב ראשון</div>
+          <div class="ads-card-desc">תיאור קצר של הרכיב.</div>
+        </div>
+        <div class="ads-card" style="flex:1;max-width:320px;">
+          <div class="ads-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg></div>
+          <div class="ads-card-title">רכיב שני</div>
+          <div class="ads-card-desc">תיאור קצר של הרכיב.</div>
+        </div>
+        <div class="ads-card" style="flex:1;max-width:320px;">
+          <div class="ads-card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>
+          <div class="ads-card-title">רכיב שלישי</div>
+          <div class="ads-card-desc">תיאור קצר של הרכיב.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>תגיות</h2>
+      <div class="ref-row">
+        <div class="ads-tag"><span class="ads-tag-icon">🎨</span> עיצוב</div>
+        <div class="ads-tag"><span class="ads-tag-icon">⚡</span> ביצועים</div>
+        <div class="ads-tag">React</div>
+        <div class="ads-tag">TypeScript</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>כפתורים</h2>
+      <div class="ref-row" style="align-items:center;">
+        <button class="ads-btn">בואו נתחיל ←</button>
+        <button class="ads-btn" disabled>לא זמין</button>
+        <button class="ads-btn-icon"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <button class="ads-btn-icon"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>פאנל זכוכית</h2>
+      <div class="ads-glass" style="max-width:400px;padding:24px;">
+        <h3 style="margin-bottom:8px;">פאנל שקוף</h3>
+        <p class="ads-text-muted" style="font-size:0.9rem;">תוכן מעל רקע מטושטש.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>ניווט נקודות</h2>
+      <div class="ads-dots">
+        <button class="ads-dot active" aria-current="true"></button>
+        <button class="ads-dot"></button>
+        <button class="ads-dot"></button>
+        <button class="ads-dot"></button>
+        <button class="ads-dot"></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>ציטוט</h2>
+      <div class="ads-blockquote" style="padding:40px;">
+        <div class="ads-blockquote-text" style="font-size:1.5rem;">
+          הדרך הטובה ביותר <mark>לחזות את העתיד</mark> היא ליצור אותו.
+        </div>
+        <a class="ads-blockquote-source" href="#">— אברהם לינקולן</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>מסגרת טרמינל</h2>
+      <div class="ads-terminal" style="max-width:520px;">
+        <div class="ads-terminal-bar">
+          <div class="ads-terminal-dots"><span></span><span></span><span></span></div>
+          <span class="ads-terminal-title">~/projects</span>
+        </div>
+        <div class="ads-terminal-body">
+          <span class="ads-terminal-prompt">$ </span>
+          <span class="ads-terminal-cmd">npm run build</span>
+          <div class="ads-terminal-output">✓ Build complete</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>מסגרת דפדפן</h2>
+      <div class="ads-browser" style="max-width:520px;">
+        <div class="ads-browser-bar">
+          <div class="ads-browser-dots"><span></span><span></span><span></span></div>
+          <div class="ads-browser-url">https://example.com</div>
+        </div>
+        <div class="ads-browser-content" style="padding:40px;text-align:center;">
+          <h3>תצוגה מקדימה</h3>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
