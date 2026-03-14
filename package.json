@@ -1,0 +1,16 @@
+{
+  "name": "avis-design-system",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "storybook"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "storybook": "npm run storybook --workspace=storybook",
+    "build-storybook": "npm run build-storybook --workspace=storybook"
+  },
+  "devDependencies": {
+    "lerna": "^8.0.0"
+  }
+}
