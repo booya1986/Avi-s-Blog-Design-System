@@ -1,0 +1,65 @@
+/* Contact Card — grid of contact info cards */
+
+.ads-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--ads-space-4);
+  max-width: 1100px;
+}
+
+.ads-contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ads-space-3);
+  padding: var(--ads-space-6) var(--ads-space-4);
+  border-radius: var(--ads-radius-lg);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  text-align: center;
+  transition: all var(--ads-transition-duration-normal) var(--ads-transition-ease);
+}
+
+.ads-contact-card:hover {
+  border-color: var(--ads-color-border-hover);
+  box-shadow: var(--ads-glow-sm);
+}
+
+.ads-contact-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ads-color-accent-bg-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ads-contact-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ads-contact-name {
+  font-size: 1rem;
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-accent);
+}
+
+.ads-contact-handle {
+  font-size: var(--ads-font-size-small);
+  font-weight: var(--ads-font-weight-regular);
+  color: var(--ads-color-text-heading);
+}
+
+.ads-contact-desc {
+  font-size: 0.78rem;
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+  line-height: 1.5;
+}

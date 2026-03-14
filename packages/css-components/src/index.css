@@ -18,3 +18,11 @@
 @import './components/blockquote.css';
 @import './components/terminal-frame.css';
 @import './components/browser-frame.css';
+@import './components/timeline.css';
+@import './components/checklist.css';
+@import './components/flow-chart.css';
+@import './components/agent-tree.css';
+@import './components/contact-card.css';
+@import './components/tool-card.css';
+@import './components/prd-frame.css';
+@import './components/about-layout.css';

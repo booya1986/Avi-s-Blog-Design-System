@@ -1,0 +1,86 @@
+/* Timeline — horizontal track with nodes */
+
+.ads-timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ads-space-8);
+}
+
+.ads-timeline-track {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  position: relative;
+  width: 85%;
+  max-width: 1100px;
+  direction: ltr;
+}
+
+.ads-timeline-track::before {
+  content: '';
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: var(--ads-gradient-line);
+}
+
+.ads-timeline-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ads-space-2);
+  position: relative;
+  z-index: 1;
+}
+
+.ads-timeline-node {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--ads-color-border-hover);
+  background: var(--ads-color-bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--ads-transition-duration-normal) var(--ads-transition-ease);
+}
+
+.ads-timeline-node svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ads-timeline-item:last-child .ads-timeline-node {
+  border-color: var(--ads-color-accent);
+  box-shadow: var(--ads-glow-md);
+}
+
+.ads-timeline-year {
+  font-size: var(--ads-font-size-xs);
+  color: var(--ads-color-accent);
+  font-weight: var(--ads-font-weight-medium);
+  text-shadow: var(--ads-glow-text);
+}
+
+.ads-timeline-title {
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-text-heading);
+}
+
+.ads-timeline-desc {
+  font-size: 0.8rem;
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+  max-width: 160px;
+  text-align: center;
+  line-height: var(--ads-leading-normal);
+}

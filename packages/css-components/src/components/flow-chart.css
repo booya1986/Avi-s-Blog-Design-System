@@ -1,0 +1,44 @@
+/* Flow Chart — horizontal step sequence */
+
+.ads-flow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+.ads-flow-step {
+  padding: var(--ads-space-2) var(--ads-space-6);
+  border-radius: var(--ads-radius-full);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  color: var(--ads-color-text-heading);
+  font-size: var(--ads-font-size-small);
+  font-weight: var(--ads-font-weight-medium);
+  white-space: nowrap;
+  transition: all var(--ads-transition-duration-normal) var(--ads-transition-ease);
+}
+
+.ads-flow-step:hover {
+  border-color: var(--ads-color-border-hover);
+  box-shadow: var(--ads-glow-sm);
+}
+
+.ads-flow-arrow {
+  color: var(--ads-color-accent);
+  font-size: 1.2rem;
+  padding: 0 var(--ads-space-2);
+  text-shadow: var(--ads-glow-text);
+  display: flex;
+  align-items: center;
+}
+
+.ads-flow-arrow svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

@@ -33,3 +33,13 @@
   font-size: 0.9rem;
   color: var(--ads-color-accent);
 }
+
+.ads-tag-icon svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

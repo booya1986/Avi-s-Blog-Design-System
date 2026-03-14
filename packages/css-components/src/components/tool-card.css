@@ -1,0 +1,104 @@
+/* Tool Card — feature card with when/edge info */
+
+.ads-tool-grid {
+  display: flex;
+  gap: var(--ads-space-5);
+  max-width: 1100px;
+  flex-wrap: wrap;
+}
+
+.ads-tool-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ads-space-3);
+  padding: var(--ads-space-5);
+  border-radius: var(--ads-radius-lg);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  flex: 1;
+  min-width: 240px;
+  transition: all var(--ads-transition-duration-normal) var(--ads-transition-ease);
+}
+
+.ads-tool-card:hover {
+  border-color: var(--ads-color-border-hover);
+  box-shadow: var(--ads-glow-sm);
+}
+
+.ads-tool-header {
+  display: flex;
+  align-items: center;
+  gap: var(--ads-space-3);
+}
+
+.ads-tool-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--ads-radius-md);
+  background: var(--ads-color-accent-bg-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ads-tool-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ads-tool-name {
+  font-size: 1rem;
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-text-heading);
+}
+
+.ads-tool-when {
+  font-size: var(--ads-font-size-xs);
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+}
+
+.ads-tool-when strong {
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-accent);
+}
+
+.ads-tool-edge {
+  font-size: 0.8rem;
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+  max-width: 300px;
+  line-height: var(--ads-leading-normal);
+}
+
+.ads-tool-tip {
+  padding: var(--ads-space-3) var(--ads-space-4);
+  border-radius: var(--ads-radius-md);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  margin-top: var(--ads-space-4);
+}
+
+.ads-tool-tip-label {
+  font-size: var(--ads-font-size-xs);
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-accent);
+  text-shadow: var(--ads-glow-text);
+  margin-bottom: var(--ads-space-1);
+}
+
+.ads-tool-tip-text {
+  font-size: var(--ads-font-size-small);
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+  line-height: var(--ads-leading-normal);
+}
+
+.ads-tool-tip-text b {
+  font-weight: var(--ads-font-weight-semibold);
+}

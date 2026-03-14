@@ -53,3 +53,47 @@ export const Grid: StoryObj = {
     </div>
   `,
 };
+
+export const DefaultEnglish: StoryObj = {
+  name: 'Default (English)',
+  render: () => `
+    <div dir="ltr" lang="en">
+      <div class="ads-card" style="max-width:320px;">
+        <div class="ads-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <div class="ads-card-title">Card Title</div>
+        <div class="ads-card-desc">A brief description of the card with additional information about the content.</div>
+      </div>
+    </div>
+  `,
+};
+
+export const GridEnglish: StoryObj = {
+  name: 'Grid (English)',
+  render: () => `
+    <div dir="ltr" lang="en" style="display:flex;gap:20px;">
+      <div class="ads-card" style="flex:1;">
+        <div class="ads-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+        </div>
+        <div class="ads-card-title">First Component</div>
+        <div class="ads-card-desc">Description of the first component.</div>
+      </div>
+      <div class="ads-card" style="flex:1;">
+        <div class="ads-card-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+        </div>
+        <div class="ads-card-title">Second Component</div>
+        <div class="ads-card-desc">Description of the second component.</div>
+      </div>
+      <div class="ads-card" style="flex:1;">
+        <div class="ads-card-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+        </div>
+        <div class="ads-card-title">Third Component</div>
+        <div class="ads-card-desc">Description of the third component.</div>
+      </div>
+    </div>
+  `,
+};

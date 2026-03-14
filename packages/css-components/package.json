@@ -13,7 +13,7 @@
     "dist/"
   ],
   "scripts": {
-    "build": "mkdir -p dist && cat src/base/reset.css src/base/typography.css src/base/grid-background.css src/components/card.css src/components/tag.css src/components/button.css src/components/glass-panel.css src/components/dots-nav.css src/components/progress-bar.css src/components/blockquote.css src/components/terminal-frame.css src/components/browser-frame.css > dist/index.css"
+    "build": "mkdir -p dist && cat src/base/reset.css src/base/typography.css src/base/grid-background.css src/components/card.css src/components/tag.css src/components/button.css src/components/glass-panel.css src/components/dots-nav.css src/components/progress-bar.css src/components/blockquote.css src/components/terminal-frame.css src/components/browser-frame.css src/components/timeline.css src/components/checklist.css src/components/flow-chart.css src/components/agent-tree.css src/components/contact-card.css src/components/tool-card.css src/components/prd-frame.css src/components/about-layout.css > dist/index.css"
   },
   "dependencies": {
     "@avilevi/tokens": "^0.1.0"

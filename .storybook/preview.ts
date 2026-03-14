@@ -1,6 +1,6 @@
 import type { Preview } from '@storybook/html';
-import '@avilevi/tokens/src/index.css';
-import '@avilevi/css-components/src/index.css';
+import '../packages/tokens/src/index.css';
+import '../packages/css-components/dist/index.css';
 
 const preview: Preview = {
   parameters: {

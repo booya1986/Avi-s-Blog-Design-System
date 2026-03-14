@@ -8,6 +8,7 @@
   --ads-color-text-heading: #dcdad5;
   --ads-color-text-body: #c5c1b9;
   --ads-color-text-muted: #a09d96;
+  --ads-color-text-code: #e6edf3;
   --ads-color-border-subtle: rgba(34, 197, 94, 0.12);
   --ads-color-border-hover: rgba(34, 197, 94, 0.3);
   --ads-color-glass-bg: rgba(27, 27, 27, 0.7);
@@ -55,4 +56,8 @@
   --ads-transition-duration-normal: 0.3s;
   --ads-transition-duration-slow: 0.5s;
   --ads-blur: 12px;
+  --ads-gradient-progress: linear-gradient(90deg, #22C55E, #4ade80);
+  --ads-gradient-line: linear-gradient(90deg, rgba(34,197,94,0.15), rgba(34,197,94,0.4), rgba(34,197,94,0.15));
+  --ads-gradient-trunk: linear-gradient(180deg, #22C55E, rgba(34,197,94,0.4));
+  --ads-gradient-radial: radial-gradient(ellipse at center, rgba(34,197,94,0.12) 0%, transparent 70%);
 }

@@ -29,3 +29,13 @@ export const IconButton: StoryObj = {
     </div>
   `,
 };
+
+export const CtaEnglish: StoryObj = {
+  name: 'CTA (English)',
+  render: () => `
+    <div dir="ltr" lang="en" style="display:flex;gap:16px;align-items:center;">
+      <button class="ads-btn">Get Started →</button>
+      <button class="ads-btn" disabled>Unavailable</button>
+    </div>
+  `,
+};

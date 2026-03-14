@@ -17,3 +17,17 @@ export const Default: StoryObj = {
     </div>
   `,
 };
+
+export const DefaultEnglish: StoryObj = {
+  name: 'Default (English)',
+  render: () => `
+    <div dir="ltr" lang="en">
+      <div class="ads-blockquote" style="padding:40px;">
+        <div class="ads-blockquote-text">
+          The best way to <mark>predict the future</mark> is to create it.
+        </div>
+        <a class="ads-blockquote-source" href="#">— Abraham Lincoln</a>
+      </div>
+    </div>
+  `,
+};
