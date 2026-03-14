@@ -1,0 +1,11 @@
+{
+  "name": "@avilevi/react-components",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React components for Avi's Design System (placeholder)",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@avilevi/tokens": "^0.1.0"
+  },
+  "license": "MIT"
+}
