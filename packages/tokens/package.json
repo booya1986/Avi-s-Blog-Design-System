@@ -1,0 +1,19 @@
+{
+  "name": "@avilevi/tokens",
+  "version": "0.1.0",
+  "description": "Design tokens for Avi's Design System",
+  "main": "src/index.css",
+  "exports": {
+    ".": "./src/index.css",
+    "./tokens.json": "./src/tokens.json",
+    "./css": "./src/index.css"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "build": "node scripts/build-tokens.mjs"
+  },
+  "keywords": ["design-tokens", "css-variables", "dark-theme"],
+  "license": "MIT"
+}

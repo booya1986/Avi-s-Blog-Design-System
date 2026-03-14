@@ -1,0 +1,58 @@
+/* Auto-generated from tokens.json — do not edit manually */
+
+:root {
+  --ads-color-bg-primary: #1b1b1b;
+  --ads-color-bg-terminal: #0d1117;
+  --ads-color-accent: #22C55E;
+  --ads-color-accent-light: #4ade80;
+  --ads-color-text-heading: #dcdad5;
+  --ads-color-text-body: #c5c1b9;
+  --ads-color-text-muted: #a09d96;
+  --ads-color-border-subtle: rgba(34, 197, 94, 0.12);
+  --ads-color-border-hover: rgba(34, 197, 94, 0.3);
+  --ads-color-glass-bg: rgba(27, 27, 27, 0.7);
+  --ads-color-accent-bg-subtle: rgba(34, 197, 94, 0.04);
+  --ads-color-accent-bg-hover: rgba(34, 197, 94, 0.07);
+  --ads-color-accent-bg-medium: rgba(34, 197, 94, 0.1);
+  --ads-font-family: 'Heebo', sans-serif;
+  --ads-font-size-h1: clamp(2rem, 4vw, 3rem);
+  --ads-font-size-h2: clamp(1.5rem, 3.5vw, 2.4rem);
+  --ads-font-size-h3: clamp(1.1rem, 2.2vw, 1.5rem);
+  --ads-font-size-body: clamp(1rem, 2vw, 1.25rem);
+  --ads-font-size-small: 0.85rem;
+  --ads-font-size-xs: 0.75rem;
+  --ads-font-weight-light: 300;
+  --ads-font-weight-regular: 400;
+  --ads-font-weight-medium: 500;
+  --ads-font-weight-semibold: 600;
+  --ads-font-weight-bold: 700;
+  --ads-font-weight-extrabold: 800;
+  --ads-leading-tight: 1.3;
+  --ads-leading-normal: 1.6;
+  --ads-leading-relaxed: 1.7;
+  --ads-leading-loose: 1.8;
+  --ads-space-1: 4px;
+  --ads-space-2: 8px;
+  --ads-space-3: 12px;
+  --ads-space-4: 16px;
+  --ads-space-5: 20px;
+  --ads-space-6: 24px;
+  --ads-space-8: 32px;
+  --ads-space-10: 40px;
+  --ads-space-15: 60px;
+  --ads-space-20: 80px;
+  --ads-radius-sm: 6px;
+  --ads-radius-md: 10px;
+  --ads-radius-lg: 14px;
+  --ads-radius-xl: 16px;
+  --ads-radius-full: 9999px;
+  --ads-glow-sm: 0 0 8px rgba(34, 197, 94, 0.3);
+  --ads-glow-md: 0 0 12px rgba(34, 197, 94, 0.4), 0 0 30px rgba(34, 197, 94, 0.15);
+  --ads-glow-lg: 0 0 15px rgba(34, 197, 94, 0.5), 0 0 40px rgba(34, 197, 94, 0.2);
+  --ads-glow-text: 0 0 8px rgba(34, 197, 94, 0.6), 0 0 20px rgba(34, 197, 94, 0.3);
+  --ads-transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --ads-transition-duration-fast: 0.25s;
+  --ads-transition-duration-normal: 0.3s;
+  --ads-transition-duration-slow: 0.5s;
+  --ads-blur: 12px;
+}
