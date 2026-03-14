@@ -2,15 +2,22 @@
   "name": "avis-design-system",
   "private": true,
   "workspaces": [
-    "packages/*",
-    "storybook"
+    "packages/*"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
-    "storybook": "npm run storybook --workspace=storybook",
-    "build-storybook": "npm run build-storybook --workspace=storybook"
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "devDependencies": {
-    "lerna": "^8.0.0"
+    "@storybook/addon-a11y": "^8.6.18",
+    "@storybook/addon-essentials": "^8.6.18",
+    "@storybook/blocks": "^8.6.18",
+    "@storybook/html": "^8.6.18",
+    "@storybook/html-vite": "^8.6.18",
+    "@storybook/theming": "^8.6.18",
+    "lerna": "^8.0.0",
+    "storybook": "^8.6.18",
+    "vite": "^6.0.0"
   }
 }
