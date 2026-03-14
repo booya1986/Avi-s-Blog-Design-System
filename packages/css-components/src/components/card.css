@@ -1,0 +1,53 @@
+/* Card — content container with icon, title, description */
+
+.ads-card {
+  padding: var(--ads-space-6);
+  border-radius: var(--ads-radius-xl);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ads-space-3);
+  transition: all var(--ads-duration-normal) var(--ads-ease);
+}
+
+.ads-card:hover {
+  border-color: var(--ads-color-border-hover);
+  background: var(--ads-color-accent-bg-hover);
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.1);
+}
+
+.ads-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--ads-radius-md);
+  background: var(--ads-color-accent-bg-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ads-card-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--ads-color-accent);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ads-card-title {
+  font-size: 1rem;
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-text-heading);
+  line-height: 1.4;
+}
+
+.ads-card-desc {
+  font-size: var(--ads-font-size-small);
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-muted);
+  line-height: var(--ads-leading-normal);
+}

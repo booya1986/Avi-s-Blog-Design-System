@@ -1,0 +1,16 @@
+/* Glass Panel — transparent container with blur */
+
+.ads-glass {
+  background: var(--ads-color-glass-bg);
+  backdrop-filter: blur(var(--ads-blur));
+  -webkit-backdrop-filter: blur(var(--ads-blur));
+  border: 1px solid var(--ads-color-border-subtle);
+  border-radius: var(--ads-radius-lg);
+  padding: var(--ads-space-4);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .ads-glass {
+    background: rgba(27, 27, 27, 0.9);
+  }
+}

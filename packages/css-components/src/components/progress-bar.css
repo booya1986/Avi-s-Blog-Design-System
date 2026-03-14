@@ -1,0 +1,13 @@
+/* Progress Bar — top-of-page progress indicator */
+
+.ads-progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(270deg, var(--ads-color-accent), var(--ads-color-accent-light));
+  transition: width 0.4s var(--ads-ease);
+  z-index: 200;
+  border-radius: 2px 0 0 2px;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.5), 0 0 20px rgba(34, 197, 94, 0.25);
+}

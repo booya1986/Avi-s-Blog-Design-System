@@ -1,0 +1,35 @@
+/* Tag — pill-shaped label/badge */
+
+.ads-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ads-space-2);
+  padding: var(--ads-space-2) var(--ads-space-4);
+  border-radius: var(--ads-radius-lg);
+  background: var(--ads-color-accent-bg-subtle);
+  border: 1px solid var(--ads-color-border-subtle);
+  color: var(--ads-color-text-body);
+  font-size: var(--ads-font-size-small);
+  font-weight: var(--ads-font-weight-regular);
+  line-height: 1.5;
+  transition: all var(--ads-duration-normal) var(--ads-ease);
+}
+
+.ads-tag:hover {
+  border-color: var(--ads-color-border-hover);
+  background: var(--ads-color-accent-bg-medium);
+  box-shadow: var(--ads-glow-sm);
+}
+
+.ads-tag-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ads-color-accent-bg-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  color: var(--ads-color-accent);
+}

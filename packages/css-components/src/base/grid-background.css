@@ -1,0 +1,34 @@
+/* Grid Background — animated grid overlay */
+
+@keyframes gridDrift {
+  0%   { background-position: 0 0; }
+  100% { background-position: 40px 40px; }
+}
+
+.ads-grid-bg {
+  position: relative;
+}
+
+.ads-grid-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: gridDrift 8s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ads-grid-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ads-grid-bg::before {
+    animation: none;
+  }
+}

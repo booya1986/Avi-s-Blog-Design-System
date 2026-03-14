@@ -1,0 +1,54 @@
+/* Typography — Heebo font, heading/body scales */
+
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap');
+
+h1, .ads-h1 {
+  font-size: var(--ads-font-size-h1);
+  font-weight: var(--ads-font-weight-bold);
+  color: var(--ads-color-text-heading);
+  line-height: var(--ads-leading-tight);
+  text-shadow: 0 0 30px rgba(34, 197, 94, 0.1);
+}
+
+h2, .ads-h2 {
+  font-size: var(--ads-font-size-h2);
+  font-weight: var(--ads-font-weight-semibold);
+  color: var(--ads-color-text-heading);
+  line-height: var(--ads-leading-tight);
+}
+
+h3, .ads-h3 {
+  font-size: var(--ads-font-size-h3);
+  font-weight: var(--ads-font-weight-medium);
+  color: var(--ads-color-text-heading);
+  line-height: var(--ads-leading-normal);
+}
+
+p, .ads-body {
+  font-size: var(--ads-font-size-body);
+  font-weight: var(--ads-font-weight-light);
+  color: var(--ads-color-text-body);
+  line-height: var(--ads-leading-relaxed);
+}
+
+.ads-text-muted {
+  color: var(--ads-color-text-muted);
+}
+
+.ads-text-accent {
+  color: var(--ads-color-accent);
+  text-shadow: var(--ads-glow-text);
+}
+
+.ads-text-small {
+  font-size: var(--ads-font-size-small);
+}
+
+.ads-text-xs {
+  font-size: var(--ads-font-size-xs);
+}
+
+.ads-text-ltr {
+  direction: ltr;
+  text-align: left;
+}
