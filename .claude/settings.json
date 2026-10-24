@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/avilevi/Documents/projects/Avi''''s Design System/**)",
+      "Read(//Users/avilevi/Documents/avi''''s/**)",
+      "Read(//Users/avilevi/Documents/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/avilevi/Documents/avi-workspace/הבלוג של אבי",
+      "/Users/avilevi/Documents/projects/Avi''''s Design System/docs",
+      "/Users/avilevi/Documents/avi-workspace/Knowledge management",
+      "/Users/avilevi/Documents/projects/Avi''s Design System/docs"
+    ]
+  }
+}
